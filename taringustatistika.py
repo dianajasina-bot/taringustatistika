@@ -35,7 +35,7 @@ def kuva_koondtabel(sagedused, fail=None):
     print(f"Veeretusi kokku: {sum(sagedused.values())}", file=fail)
     
 def täringuveeretus(veeretused, tahke):
-    # Alguses on iga võimaliku tulemuse sagedus null.
+    # Simuleerib täringuviskeid ja loendab, mitu korda iga silmade arv esineb. Alguses on iga võimaliku tulemuse sagedus null.
     rida = {}
     for arv in range(1, tahke + 1):
         rida[f"Number {arv}"] = 0
